@@ -4,16 +4,18 @@
 
 ## 下载
 
-**[mpv-wdv-static.zip（最新）](https://github.com/lggmoon/mpv-wdv-release/releases/latest/download/mpv-wdv-static.zip)**
+每次只保留最新一版，文件名与 [mpv-wdv](https://github.com/lggmoon/mpv-wdv) 的静态包一致：`mpv-wdv-x86_64-<构建日期>-g<提交>.zip`。
 
 <!-- latest:start -->
 | 项 | 值 |
 | --- | --- |
-| 版本 | 待发布 |
-| 构建日期 | — |
-| 包大小 | — |
-| SHA-256 | — |
+| 版本 | `20261205-g8786a5a32` |
+| 文件 | [`mpv-wdv-x86_64-20261205-g8786a5a32.zip`](https://github.com/lggmoon/mpv-wdv-release/releases/download/20261205-g8786a5a32/mpv-wdv-x86_64-20261205-g8786a5a32.zip) |
+| 大小 | 64 MB |
+| SHA-256 | `0f7573ef412743642a8566b3d17241a0cf2cd6e803ba9c0bcc5888c7fd78ba74` |
 <!-- latest:end -->
+
+历史版本不保留；[全部 Release](https://github.com/lggmoon/mpv-wdv-release/releases)。
 
 ## 使用
 
