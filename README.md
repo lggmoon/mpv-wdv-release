@@ -8,7 +8,7 @@
 
 ## 主要特性
 
-- **杜比视界**：走 TV-led 路径（NVAPI 设输出模式 + 电视端 DV 元数据），只声明 LLDV 的电视也会被强制到 TV-led；支持 profile 5/7/8 的常见片源
+- **杜比视界**：走 TV-led 路径（NVAPI 设输出模式 + 电视端 DV 元数据），支持 profile 5/7/8 的常见片源
 - **逐帧决策**：`dv/out/out_plan.c` 每帧根据片源、窗口状态、电视能力，从四套模板（`SDR-Reset`、`HDR-SDR`、`HDR-Passthrough`、`Dolby-Vision`）里选一套，作为单次事务应用，不依赖 `profile-cond` 猜测
 - **干净的退出链**：退出时先写回进入前的 HDR 快照，再由 `mpv-wdv-clean.exe` 及其子进程各写一次 SDR，让驱动按正确顺序做进程退出清理，最后撤 timing、还原色彩；崩溃残留的 mode 7 会在下次进场时自动清掉，避免后续 HDR10 片源紫屏
 - **HDR10 / SDR 自动切换**：HDR10 走 Windows HDR 开关 + PQ 直通，SDR 回到系统默认，不做多余的 tone map
@@ -40,8 +40,8 @@
 ## 系统要求
 
 - Windows 10/11 x64
-- 支持 HDR 输出的 NVIDIA 或 AMD 显卡，HDMI 2.0 及以上，直连电视（经过不支持 HDR 的功放/分配器会失去 HDR/DV）
-- 杜比视界需要电视端支持，TV-led 或 LLDV 均可；没有 DV 能力的电视会自动走 HDR10/SDR
+- NVIDIA 显卡（DV 输出依赖 NVAPI），HDMI 2.0 及以上，直连电视（经过不支持 HDR 的功放/分配器会失去 HDR/DV）
+- 杜比视界需要电视端支持；没有 DV 能力的电视会自动走 HDR10/SDR
 - 静态包不依赖任何外部 DLL，也不需要安装运行库
 
 ## 已知限制
