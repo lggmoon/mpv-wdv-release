@@ -151,7 +151,7 @@ $Notes
 $newBody = @{
     tag_name         = $Version
     target_commitish = 'master'
-    name             = "mpv-wdv 静态包 $Version"
+    name             = "mpv-wdv $Version"
     body             = $bodyText
     draft            = $false
     prerelease       = $false
