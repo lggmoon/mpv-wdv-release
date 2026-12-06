@@ -98,9 +98,11 @@ $block = @"
 | SHA-256 | ``$sha256`` |
 <!-- latest:end -->
 "@
+if ($readme -notmatch '(?s)<!-- latest:start -->.*?<!-- latest:end -->') { throw 'README 里找不到 latest 标记块' }
 $updated = [regex]::Replace($readme, '(?s)<!-- latest:start -->.*?<!-- latest:end -->', $block.TrimEnd())
-if ($updated -eq $readme) { throw 'README 里找不到 latest 标记块' }
-[IO.File]::WriteAllText($readmePath, $updated, (New-Object Text.UTF8Encoding($false)))
+if ($updated -ne $readme) {
+    [IO.File]::WriteAllText($readmePath, $updated, (New-Object Text.UTF8Encoding($false)))
+}
 
 & git -C $repoRoot add README.md
 & git -C $repoRoot diff --cached --quiet
