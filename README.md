@@ -26,10 +26,10 @@
 <!-- latest:start -->
 | 项 | 值 |
 | --- | --- |
-| 版本 | `20261205-g8786a5a32` |
-| 文件 | [`mpv-wdv-x86_64-20261205-g8786a5a32.zip`](https://github.com/lggmoon/mpv-wdv-release/releases/download/20261205-g8786a5a32/mpv-wdv-x86_64-20261205-g8786a5a32.zip) |
+| 版本 | `20261210-g27162374a` |
+| 文件 | [`mpv-wdv-x86_64-20261210-g27162374a.zip`](https://github.com/lggmoon/mpv-wdv-release/releases/download/20261210-g27162374a/mpv-wdv-x86_64-20261210-g27162374a.zip) |
 | 大小 | 64 MB |
-| SHA-256 | `0f7573ef412743642a8566b3d17241a0cf2cd6e803ba9c0bcc5888c7fd78ba74` |
+| SHA-256 | `29123c535ce6cbc87ceb2de87f13490256fecaa7d9c45ca87d868c381fa0ce80` |
 <!-- latest:end -->
 
 历史版本不保留；[全部 Release](https://github.com/lggmoon/mpv-wdv-release/releases)。
